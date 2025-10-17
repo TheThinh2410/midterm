@@ -1,0 +1,235 @@
+/* COLOR PALETTE
+https://coolors.co/93827f-f3f9d2-bdc4a7-2f2f2f 
+#93827f - Cinereous
+#f3f9d2 - Cream
+#bdc4a7 - Sage
+#2f2f2f - Jet
+#343434 Dark color for fonts on a light background
+#F7FFF7 light color for fonts on a dark background
+*/
+
+
+
+/* Global styles
+------------------------------------*/
+html {
+    box-sizing: border-box;
+  }
+  *, *:before, *:after {
+    box-sizing: inherit;
+  }
+  
+  body {
+    color: #343434;
+    margin: 0;
+    padding: 0;
+    font-size: 18px;
+    line-height: 1.5;
+  }
+  img {
+    width: 300px;
+    height: 200px;
+  }
+  .project-item a {
+    color: #0000EE;
+    column-count: 2;
+    
+  }
+  .projects {
+    column-count: 1;
+  }
+  .project-item a:hover {
+    text-decoration: none;
+    cursor:help;
+  }
+  h1 {
+    font-size: 5em;
+    line-height: 1;
+  }
+  h2 {
+    font-size: 1.25em;
+  }
+  header h2 {
+    font-size: 2em;
+  }
+  header p {
+    color: #F7FFF7;
+    font-weight: 500;
+    font-size: medium;
+  }
+  h1, h2 {
+    font-weight: 700;
+    margin: 0;
+  }
+  .content-wrap {
+    max-width: 800px;
+    width: 85%;
+    margin: 0 auto;
+    padding: 60px 0;
+  }
+  h3 {
+    margin-bottom: 0;
+  }
+  .item-details h3 + p {
+    font-style: italic;
+  }
+  .item-details h3 ~ p {
+    margin: 0;
+  }
+  .divider > section {
+    border-bottom: 1px dashed #343434;
+    padding: 25px 0;
+  }
+  .divider > section:last-of-type {
+    border-bottom: none;
+  }
+  
+  
+  
+  /* Profile
+  ------------------------------------*/
+  header {
+    background-color: #93827f;
+    color: #343434;
+  }
+  
+  
+  /* Projects
+  ------------------------------------*/
+  .projects {
+    /* background: ; */
+    background-color: #F3F9D2;
+  }
+  .projects a {
+    color: blue;
+  }
+  .projects .btn {
+    /* color: ; */
+    /* background: ; */
+    text-decoration: none;
+    padding: 8px;
+    border-radius: 4px;
+    display: inline-block;
+  }
+  .projects .btn:hover {
+    background-color: aliceblue;
+    /* background: ; */
+  }
+  .project-item {
+    overflow: hidden;
+  }
+  .project-item h3 {
+    margin-top: 0;
+  }
+  .projects h2 {
+    color: #343434;
+    font-size: 40px;
+  }
+  .projects  .special{
+    font-style: italic;
+    font-weight: 600;
+  }
+  .project-item p {
+    font-weight: 400;
+    font-variant: small-caps;
+    font-size: 15px;
+  
+  }
+  
+  /* Education
+  ------------------------------------*/
+  .education {
+    background-color: #BDC4A7;
+    background-position: top right;
+    padding-bottom: 100px;
+  }
+  .education p {
+    width: 60%;
+    color: #343434;
+  }
+  .education h2 {
+    color: #343434;
+    font-size: 40px;
+  }
+  .education .special {
+    font-style: italic;
+    font-weight: 600;
+  
+  }
+  .education .list-classes {
+    font-variant: small-caps;
+    font-weight: 500;
+    color: #343434;
+  }
+
+  .list-classes p {
+    font-variant: small-caps;
+    font-weight: 500;
+    color: #343434;
+  }
+  
+
+  .education .btn {
+    font-variant: small-caps;
+    font-weight: 500;
+    color: blue;
+  }
+  
+  /* Contact Info
+  ------------------------------------*/
+  footer {
+    background-color: #2F2F2F;
+    color:whitesmoke; 
+  }
+  .contact-list {
+    list-style-type: none;
+    padding: 0;
+    font-weight: 800;
+
+  }
+  .contact-list a {
+    padding: 15px;
+    display: inline-block;
+    color: whitesmoke; 
+  }
+
+
+/* Responsive
+------------------------------------*/
+@media screen and (min-width:750px){
+  header, footer {
+    text-align: center;
+  }
+  .project-item img {
+    float: left;
+    margin-right: 20px;
+  }
+
+  .job-item {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    column-gap: 20px;
+  }
+  .contact-list {
+    display: flex;
+    justify-content: center;
+  }
+}
+
+@media screen and (max-width:749px){
+  h1 {
+    font-size: 2em;
+    line-height: 0.9;
+    margin-bottom: 20px;
+  }
+  h2 {
+    font-size: 1.2em;
+    line-height: 1;
+  }
+  .contact-list a {
+    padding: 5px;
+  }
+  img {
+    width: 200px;
+  }
+}
